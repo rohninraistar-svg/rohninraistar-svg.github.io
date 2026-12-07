@@ -396,7 +396,7 @@ const cam=new T.PerspectiveCamera(55,1,.1,100);cam.position.set(0,0,9);
 /* film texture: four graded frames between sprocket holes */
 const k=document.createElement("canvas");k.width=1024;k.height=160;const g=k.getContext("2d");
 g.fillStyle="#1A1030";g.fillRect(0,0,1024,160);
-[["#2A1405","#FF3D8B"],["#03080A","#2B6F78"],["#1A0D05","#C6602B"],["#0B1215","#8FA3A6"]].forEach((c,i)=>{const x=i*256+14,gr=g.createLinearGradient(x,0,x+228,160);gr.addColorStop(0,c[0]);gr.addColorStop(1,c[1]);g.fillStyle=gr;g.fillRect(x,34,228,92)});
+[["#2A1457","#FF3D8B"],["#05041A","#19E3FF"],["#2A1457","#FFE14A"],["#0D0B26","#7B5CFF"]].forEach((c,i)=>{const x=i*256+14,gr=g.createLinearGradient(x,0,x+228,160);gr.addColorStop(0,c[0]);gr.addColorStop(1,c[1]);g.fillStyle=gr;g.fillRect(x,34,228,92)});
 for(let i=0;i<32;i++){g.clearRect(i*32+8,8,16,16);g.clearRect(i*32+8,136,16,16)}
 const tex=new T.CanvasTexture(k);tex.wrapS=T.RepeatWrapping;tex.anisotropy=4;
 
